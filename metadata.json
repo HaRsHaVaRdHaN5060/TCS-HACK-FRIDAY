@@ -1,0 +1,6 @@
+{
+  "name": "AI Document Intake & Exception Manager",
+  "description": "An AI-assisted document classification, validation, and exception-resolution workflow for financial services (banking and insurance). Includes an integrated AI QA code analysis agent, comprehensive specifications, and diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
